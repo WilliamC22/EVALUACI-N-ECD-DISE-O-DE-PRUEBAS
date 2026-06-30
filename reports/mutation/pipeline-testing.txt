@@ -1,0 +1,10 @@
+PIPELINE DE TESTING INTEGRAL
+
+1. Análisis estático: ESLint
+2. Pruebas unitarias: Jasmine
+3. Property-Based Testing: fast-check
+4. Contract Testing: AJV
+5. Mutation Testing: StrykerJS
+6. Pruebas combinatorias: Orquestador por riesgo
+7. Dashboard: Reporte HTML de Stryker
+8. Informe técnico: Resultados y análisis
